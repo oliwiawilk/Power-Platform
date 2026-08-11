@@ -1,4 +1,4 @@
-# Employee Onboarding Feedback App
+# Employee Training Request & Approval Solution
 
 ## Overview
 This app was designed to help organizations collect, centralize, and prioritize employee feedback during the onboarding process.
