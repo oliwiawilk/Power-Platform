@@ -22,3 +22,16 @@ A streamlined leave management system for employees and managers with an automat
 
 👉 [View Project](./Request-Absence-App)
 
+### 3. Employee Training Request & Approval Solution
+A business application designed to streamline the employee training request and approval process using Power Apps, Power Automate, and SharePoint.
+
+- Training request submission
+- Line Manager selection
+- Automated approval workflow
+- Manager approval and rejection
+- Request status tracking
+- Search and filtering functionality
+- Employee notifications
+
+👉 [View Project](./Employee-Training-Request-App)
+
