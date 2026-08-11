@@ -1,6 +1,3 @@
-dd
-
-
 # Employee Onboarding Feedback App
 
 ## Overview
@@ -36,8 +33,10 @@ Employees can submit training requests, select their Line Manager, and track the
 
 
 ## Screenshots
-![App Overview](./Images/Overview.png)
 ![App Overview](./Images/Screenshot1.png)
+![App Overview](./Images/Screenshot2.png)
+![App Overview](./Images/Screenshot3.png)
+![App Overview](./Images/Screenshot4.png)
 
 ## How It Works
 
